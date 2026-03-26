@@ -11,11 +11,11 @@
 
 DOCS READING ORDER
 
-admin-portal/overview.md
-admin-portal/auth-session-flow.md
-admin-portal/api-contracts.md
-admin-portal/onboarding-invites.md
-admin-portal/rbac-acl.md
-admin-portal/operations-flows.md
-admin-portal/audit-and-security.md
-admin-portal/implementation-checklist.md
+- admin-portal/overview.md
+- admin-portal/auth-session-flow.md
+- admin-portal/api-contracts.md
+- admin-portal/onboarding-invites.md
+- admin-portal/rbac-acl.md
+- admin-portal/operations-flows.md
+- admin-portal/audit-and-security.md
+- admin-portal/implementation-checklist.md
